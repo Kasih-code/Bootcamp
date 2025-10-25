@@ -3,255 +3,251 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yurmayur Bintan - Sambal Lingkung Ikan Tongkol khas Bintan yang autentik, 100% homemade dengan resep tradisional">
-    <meta name="keywords" content="sambal lingkung, ikan tongkol, bintan, makanan tradisional, yurmayur">
-    <meta name="author" content="Yurmayur Bintan">
-    
     <title>Yurmayur Bintan - Sambal Lingkung Ikan Tongkol</title>
-    
-    <!-- Link to external CSS -->
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Favicon (optional) -->
-    <!-- <link rel="icon" href="images/favicon.ico" type="image/x-icon"> -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
-    <!-- ==================== NAVIGATION BAR ==================== -->
-    <nav>
-        <div class="logo" onclick="goToHome()">
-            <!-- Logo Image (replace with actual logo) -->
-            <div class="logo-circle">
-                <img src="IMAGES/Logo.jpg" alt="Yurmayur Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='🌿';">
-            </div>
-            <div class="logo-text">
-                YURMAYUR<br>BINTAN
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Logo - Tambahkan logo Yurmayur disini -->
+                <div class="logo">
+                    <img src="images/logo/logo.jpg" alt="Yurmayur Bintan Logo">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: logo-yurmayur.png
+                    - Lokasi: images/logo-yurmayur.png
+                    - Ukuran recommended: 150x100px
+                    - Format: PNG dengan background transparan
+                    -->
+                </div>
+                
+                <!-- Navigation Menu -->
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
-        
-        <!-- Navigation Menu -->
-        <ul>
-            <li><a href="#" onclick="showPage('home')" class="nav-link active">Home</a></li>
-            <li><a href="#" onclick="showPage('gallery')" class="nav-link">Gallery</a></li>
-            <li><a href="#" onclick="showPage('contact')" class="nav-link">Contact</a></li>
-        </ul>
-    </nav>
+    </header>
 
-    <!-- ==================== HOME PAGE ==================== -->
-    <div id="home" class="page active">
-        <section class="hero">
-            
-            <!-- Hero Image Section -->
-            <div class="hero-image">
-                <div class="sambal-bowl">
-                    <div class="sambal-content">
-                        <!-- You can replace this with actual sambal image -->
-                        <img src="IMAGES/SAMBAL1.jpg" alt="Sambal Lingkung" class="sambal-img" onerror="this.style.display='none'">
-                        <div class="chili"></div>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Left Side - Product Image -->
+                <div class="hero-image">
+                    <img src="images/sambal-bowl-main.png" alt="Sambal Lingkung Ikan Tongkol">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: sambal-bowl-main.png
+                    - Lokasi: images/sambal-bowl-main.png
+                    - Ukuran recommended: 600x600px
+                    - Deskripsi: Foto sambal dalam mangkuk kayu dengan cabai merah
+                    -->
+                </div>
+                
+                <!-- Right Side - Product Info -->
+                <div class="hero-info">
+                    <div class="brand-tag">
+                        <img src="images/logo-small.png" alt="Yurmayur">
+                        <span>YURMAYUR BINTAN</span>
+                    </div>
+                    
+                    <h1 class="hero-title">SAMBAL LINGKUNG IKAN TONGKOL</h1>
+                    
+                    <p class="hero-description">
+                        Rasakan cita rasa khas Bintan yang autentik, 
+                        dibuat dari bahan segar dan resep tradisional.
+                    </p>
+                    
+                    <!-- Product Features -->
+                    <div class="hero-features">
+                        <h3>Keunggulan :</h3>
+                        <ul>
+                            <li>✓ 100% Homemade</li>
+                            <li>✓ Tahan Lama</li>
+                            <li>✓ Rasa Autentik</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Product Variants Image -->
+                    <div class="hero-variants">
+                        <img src="images/product-variants.png" alt="Varian Produk Yurmayur">
+                        <!-- 
+                        DOKUMENTASI IMAGE:
+                        - Nama file: product-variants.png
+                        - Lokasi: images/product-variants.png
+                        - Ukuran recommended: 400x400px (circular)
+                        - Deskripsi: Foto beberapa toples sambal dengan label berbeda
+                        -->
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <!-- Hero Content Section -->
-            <div class="hero-content" style="position: relative;">
-                <h1>SAMBAL LINGKUNG IKAN TONGKOL</h1>
-                <p>Rasakan cita rasa khas Bintan yang autentik,<br>dibuat dari bahan segar dan resep tradisional.</p>
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">GALLERY</h2>
+            
+            <p class="section-description">
+                Dari dapur Melayu Bintan yang penuh cita rasa, lahirlah Sambal Lingkung Ikan Tongkol, 
+                olahan khas yang memadukan kelembutan daging ikan dengan aroma kelapa sangrai dan bumbu 
+                rempah pilihan.
+            </p>
+            
+            <!-- Gallery Grid - 4 Images -->
+            <div class="gallery-grid">
+                <!-- Image 1 - Product Display -->
+                <div class="gallery-item">
+                    <img src="images/gallery-1-products.jpg" alt="Produk Yurmayur">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: gallery-1-products.jpg
+                    - Lokasi: images/gallery-1-products.jpg
+                    - Ukuran recommended: 500x400px
+                    - Deskripsi: Foto toples-toples sambal di nampan bambu
+                    -->
+                </div>
                 
-                <!-- Call to Action Button -->
-                <a href="https://wa.me/6281270019380?text=Halo%20Yurmayur%20Bintan%2C%20saya%20ingin%20memesan%20Sambal%20Lingkung%20Ikan%20Tongkol" target="_blank" class="btn-primary">Pesan Sekarang</a>
+                <!-- Image 2 - Cooking Process -->
+                <div class="gallery-item">
+                    <img src="images/gallery-2-cooking.jpg" alt="Proses Memasak">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: gallery-2-cooking.jpg
+                    - Lokasi: images/gallery-2-cooking.jpg
+                    - Ukuran recommended: 500x400px
+                    - Deskripsi: Foto ibu memasak sambal
+                    -->
+                </div>
                 
-                <!-- Product Features -->
-                <div class="features">
-                    <h3>Keunggulan :</h3>
+                <!-- Image 3 - Raw Materials -->
+                <div class="gallery-item">
+                    <img src="images/gallery-3-fish.jpg" alt="Ikan Tongkol Segar">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: gallery-3-fish.jpg
+                    - Lokasi: images/gallery-3-fish.jpg
+                    - Ukuran recommended: 500x400px
+                    - Deskripsi: Foto ikan tongkol segar di atas daun pisang dengan toples sambal
+                    -->
+                </div>
+                
+                <!-- Image 4 - Finished Product -->
+                <div class="gallery-item">
+                    <img src="images/gallery-4-sambal-close.jpg" alt="Sambal Lingkung">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: gallery-4-sambal-close.jpg
+                    - Lokasi: images/gallery-4-sambal-close.jpg
+                    - Ukuran recommended: 500x400px
+                    - Deskripsi: Close-up foto sambal dalam mangkuk kayu
+                    -->
+                </div>
+            </div>
+            
+            <!-- CTA Button -->
+            <div class="gallery-cta">
+                <button class="btn-primary" onclick="window.location.href='gallery.html'">
+                    Lihat Selengkapnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- STORE LOCATION SECTION -->
+    <section class="store-section">
+        <div class="container">
+            <h2 class="section-title">Yurmayur Bintan Stores</h2>
+            
+            <div class="store-info">
+                <!-- Address Info -->
+                <div class="store-address">
+                    <h3>Alamat</h3>
+                    <p>
+                        Jl. Beringin Indah Barat,<br>
+                        Gang Pelita, Kelurahan Batu IX,<br>
+                        Kecamatan Tanjungpinang Timur,<br>
+                        Kota Tanjungpinang, Provinsi Kepulauan Riau, 
+                        Indonesia - 29125.
+                    </p>
+                </div>
+                
+                <!-- Store Photo -->
+                <div class="store-image">
+                    <img src="images/store-front.jpg" alt="Toko Yurmayur Bintan">
+                    <!-- 
+                    DOKUMENTASI IMAGE:
+                    - Nama file: store-front.jpg
+                    - Lokasi: images/store-front.jpg
+                    - Ukuran recommended: 600x400px
+                    - Deskripsi: Foto depan toko Yurmayur dengan bendera Indonesia
+                    -->
+                </div>
+            </div>
+            
+            <!-- CTA Section -->
+            <div class="store-cta">
+                <p class="cta-text">Tertarik dengan jualan kami?</p>
+                <button class="btn-primary" onclick="window.location.href='contact.html'">
+                    Pesan Sekarang
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Navigation Column -->
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
                     <ul>
-                        <li>100% Homemade</li>
-                        <li>Tahan Lama</li>
-                        <li>Rasa Autentik</li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-
-                <!-- Product Display Circle -->
-                <div class="product-image">
-                    <div class="jars">
-                        <!-- Replace with actual product images -->
-                        <div class="jar">
-                            <img src="IMAGES/sambal1" alt="Sambal Jar 1" onerror="this.style.display='none'">
-                        </div>
-                        <div class="jar">
-                            <img src="images/product-jar-2.png" alt="Sambal Jar 2" onerror="this.style.display='none'">
-                        </div>
-                        <div class="jar">
-                            <img src="images/product-jar-3.png" alt="Sambal Jar 3" onerror="this.style.display='none'">
-                        </div>
-                        <div class="jar">
-                            <img src="images/product-jar-4.png" alt="Sambal Jar 4" onerror="this.style.display='none'">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <!-- ==================== GALLERY PAGE ==================== -->
-    <div id="gallery" class="page">
-        
-        <!-- Gallery Hero Section -->
-        <section class="gallery-hero">
-            <h1>GALLERY</h1>
-            <p>Dari dapur Melayu Bintan yang penuh cita rasa, lahirlah Sambal Lingkung Ikan Tongkol, olahan khas yang memadukan kelembutan daging ikan dengan aroma kelapa sangrai dan bumbu rempah pilihan.</p>
-        </section>
-
-        <!-- Main Product Display -->
-        <div class="gallery-main-image">
-            <div class="product-display">
-                <!-- Replace with actual product arrangement image -->
-                <img src="images/product-arrangement.png" alt="Produk Yurmayur" class="product-img" onerror="this.style.display='none'">
-            </div>
-        </div>
-
-        <!-- Process Section -->
-        <section class="process-section">
-            <h2>Proses Memasak</h2>
-            <div class="process-content">
-                <div class="process-text">
-                    <p>Sambal Lingkung Ikan Tongkol memadukan suwiran ikan, kelapa sangrai, dan rempah tumis menjadi sajian gurih khas Melayu yang kaya aroma dan tradisi.</p>
-                    <a href="#" onclick="showPage('contact')" class="btn-primary">Pesan Sekarang</a>
+                
+                <!-- Contact Column -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="https://wa.me/6281270019388" target="_blank">Whatsapp</a></li>
+                        <li><a href="contact.html">Alamat</a></li>
+                    </ul>
                 </div>
                 
-                <!-- Process Image -->
-                <div class="process-image">
-                    <div class="process-img">
-                        <!-- Replace with actual cooking process image -->
-                        <img src="images/cooking-process.png" alt="Proses Memasak" onerror="this.style.display='none'">
-                    </div>
+                <!-- Social Media Column -->
+                <div class="footer-col">
+                    <h4>Social Media</h4>
+                    <ul>
+                        <li><a href="https://facebook.com/fauzani" target="_blank">Facebook</a></li>
+                    </ul>
                 </div>
-            </div>
-        </section>
-
-        <!-- Ingredient Images Grid -->
-        <div class="ingredient-grid">
-            <!-- Ingredient Card 1 -->
-            <div class="ingredient-card">
-                <img src="images/ingredient-1.png" alt="Bahan 1" onerror="this.style.display='none'">
             </div>
             
-            <!-- Ingredient Card 2 -->
-            <div class="ingredient-card">
-                <img src="images/ingredient-2.png" alt="Bahan 2" onerror="this.style.display='none'">
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>Taste the Authentic — Sambal Lingkung by Yurmayur</p>
+                <p>&copy; 2025 Yurmayur Bintan. All Rights Reserved</p>
             </div>
-        </div>
-    </div>
-
-    <!-- ==================== CONTACT PAGE ==================== -->
-    <div id="contact" class="page">
-        
-        <!-- Contact Hero Section -->
-        <section class="contact-hero">
-            <h1>CONTACT US</h1>
-            <p>Hubungi Kami<br>Kami Siap Menerima Pesanan Anda</p>
-        </section>
-
-        <!-- Contact Information -->
-        <div class="contact-info">
-            <p>Temukan Kami diberbagai Platform Berikut Untuk Informasi, Pemesanan dan Update Terbaru Dari Yurmayur Bintan</p>
-
-            <!-- Contact Methods -->
-            <div class="contact-methods">
-                
-                <!-- Phone Contact -->
-                <div class="contact-method">
-                    <a href="tel:+6281270019380" class="contact-link">
-                        <div class="contact-icon">📞</div>
-                        <h3>Phone Number</h3>
-                        <p>+62 812-7001-938</p>
-                    </a>
-                </div>
-                
-                <!-- WhatsApp Contact -->
-                <div class="contact-method">
-                    <a href="https://wa.me/6281270019380" target="_blank" class="contact-link">
-                        <div class="contact-icon">💬</div>
-                        <h3>Whatsapp</h3>
-                        <p>+62 812-7001-938</p>
-                    </a>
-                </div>
-                
-                <!-- Facebook Contact -->
-                <div class="contact-method">
-                    <a href="https://facebook.com/fauzani" target="_blank" class="contact-link">
-                        <div class="contact-icon">👤</div>
-                        <h3>Facebook</h3>
-                        <p>Fauzani</p>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Store Location Section -->
-        <section class="store-section">
-            <h2>Yurmayur Bintan Stores</h2>
-            <div class="store-content">
-                
-                <!-- Store Address -->
-                <div class="store-info">
-                    <h3>Alamat</h3>
-                    <p>Jl. Beringin Indah Barat,<br>
-                    Gang Pelita, Kelurahan Batu IX,<br>
-                    Kecamatan Tanjungpinang Timur,<br>
-                    Kota Tanjungpinang, Provinsi Kepulauan Riau, Indonesia - 29125.</p>
-                </div>
-                
-                <!-- Store Image -->
-                <div class="store-image">
-                    <div class="store-img">
-                        <!-- Replace with actual store image -->
-                        <img src="images/store-front.png" alt="Toko Yurmayur" onerror="this.style.display='none'">
-                    </div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <!-- ==================== FOOTER ==================== -->
-    <footer>
-        <div class="footer-content">
-            
-            <!-- Navigation Links -->
-            <div class="footer-section">
-                <h3>Navigasi</h3>
-                <ul>
-                    <li><a href="#" onclick="showPage('home')">Home</a></li>
-                    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
-                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
-                </ul>
-            </div>
-            
-            <!-- Contact Links -->
-            <div class="footer-section">
-                <h3>Contact</h3>
-                <ul>
-                    <li><a href="https://wa.me/6281270019380" target="_blank">Whatsapp</a></li>
-                    <li><a href="#" onclick="showPage('contact')">Alamat</a></li>
-                </ul>
-            </div>
-            
-            <!-- Social Media Links -->
-            <div class="footer-section">
-                <h3>Social Media</h3>
-                <ul>
-                    <li><a href="https://facebook.com/fauzani" target="_blank">Facebook</a></li>
-                    <li><a href="https://instagram.com/yurmayurbintan" target="_blank">Instagram</a></li>
-                </ul>
-            </div>
-        </div>
-        
-        <!-- Copyright -->
-        <div class="footer-bottom">
-            <p>Taste the Authentic — Sambal Lingkung by Yurmayur<br>© 2025 Yurmayur Bintan. All Rights Reserved</p>
         </div>
     </footer>
 
-    <!-- Link to external JavaScript -->
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
