@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yurmayur Bintan - Sambal Lingkung Ikan Tongkol khas Bintan yang autentik, 100% homemade dengan resep tradisional">
+    <meta name="keywords" content="sambal lingkung, ikan tongkol, bintan, makanan tradisional, yurmayur">
+    <meta name="author" content="Yurmayur Bintan">
+    
+    <title>Yurmayur Bintan - Sambal Lingkung Ikan Tongkol</title>
+    
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (optional) -->
+    <!-- <link rel="icon" href="images/favicon.ico" type="image/x-icon"> -->
+</head>
+<body>
+    
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <nav>
+        <div class="logo" onclick="goToHome()">
+            <!-- Logo Image (replace with actual logo) -->
+            <div class="logo-circle">
+                <img src="IMAGES/Logo.jpg" alt="Yurmayur Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='🌿';">
+            </div>
+            <div class="logo-text">
+                YURMAYUR<br>BINTAN
+            </div>
+        </div>
+        
+        <!-- Navigation Menu -->
+        <ul>
+            <li><a href="#" onclick="showPage('home')" class="nav-link active">Home</a></li>
+            <li><a href="#" onclick="showPage('gallery')" class="nav-link">Gallery</a></li>
+            <li><a href="#" onclick="showPage('contact')" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ==================== HOME PAGE ==================== -->
+    <div id="home" class="page active">
+        <section class="hero">
+            
+            <!-- Hero Image Section -->
+            <div class="hero-image">
+                <div class="sambal-bowl">
+                    <div class="sambal-content">
+                        <!-- You can replace this with actual sambal image -->
+                        <img src="IMAGES/SAMBAL1.jpg" alt="Sambal Lingkung" class="sambal-img" onerror="this.style.display='none'">
+                        <div class="chili"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Content Section -->
+            <div class="hero-content" style="position: relative;">
+                <h1>SAMBAL LINGKUNG IKAN TONGKOL</h1>
+                <p>Rasakan cita rasa khas Bintan yang autentik,<br>dibuat dari bahan segar dan resep tradisional.</p>
+                
+                <!-- Call to Action Button -->
+                <a href="https://wa.me/6281270019380?text=Halo%20Yurmayur%20Bintan%2C%20saya%20ingin%20memesan%20Sambal%20Lingkung%20Ikan%20Tongkol" target="_blank" class="btn-primary">Pesan Sekarang</a>
+                
+                <!-- Product Features -->
+                <div class="features">
+                    <h3>Keunggulan :</h3>
+                    <ul>
+                        <li>100% Homemade</li>
+                        <li>Tahan Lama</li>
+                        <li>Rasa Autentik</li>
+                    </ul>
+                </div>
+
+                <!-- Product Display Circle -->
+                <div class="product-image">
+                    <div class="jars">
+                        <!-- Replace with actual product images -->
+                        <div class="jar">
+                            <img src="IMAGES/sambal1" alt="Sambal Jar 1" onerror="this.style.display='none'">
+                        </div>
+                        <div class="jar">
+                            <img src="images/product-jar-2.png" alt="Sambal Jar 2" onerror="this.style.display='none'">
+                        </div>
+                        <div class="jar">
+                            <img src="images/product-jar-3.png" alt="Sambal Jar 3" onerror="this.style.display='none'">
+                        </div>
+                        <div class="jar">
+                            <img src="images/product-jar-4.png" alt="Sambal Jar 4" onerror="this.style.display='none'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== GALLERY PAGE ==================== -->
+    <div id="gallery" class="page">
+        
+        <!-- Gallery Hero Section -->
+        <section class="gallery-hero">
+            <h1>GALLERY</h1>
+            <p>Dari dapur Melayu Bintan yang penuh cita rasa, lahirlah Sambal Lingkung Ikan Tongkol, olahan khas yang memadukan kelembutan daging ikan dengan aroma kelapa sangrai dan bumbu rempah pilihan.</p>
+        </section>
+
+        <!-- Main Product Display -->
+        <div class="gallery-main-image">
+            <div class="product-display">
+                <!-- Replace with actual product arrangement image -->
+                <img src="images/product-arrangement.png" alt="Produk Yurmayur" class="product-img" onerror="this.style.display='none'">
+            </div>
+        </div>
+
+        <!-- Process Section -->
+        <section class="process-section">
+            <h2>Proses Memasak</h2>
+            <div class="process-content">
+                <div class="process-text">
+                    <p>Sambal Lingkung Ikan Tongkol memadukan suwiran ikan, kelapa sangrai, dan rempah tumis menjadi sajian gurih khas Melayu yang kaya aroma dan tradisi.</p>
+                    <a href="#" onclick="showPage('contact')" class="btn-primary">Pesan Sekarang</a>
+                </div>
+                
+                <!-- Process Image -->
+                <div class="process-image">
+                    <div class="process-img">
+                        <!-- Replace with actual cooking process image -->
+                        <img src="images/cooking-process.png" alt="Proses Memasak" onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ingredient Images Grid -->
+        <div class="ingredient-grid">
+            <!-- Ingredient Card 1 -->
+            <div class="ingredient-card">
+                <img src="images/ingredient-1.png" alt="Bahan 1" onerror="this.style.display='none'">
+            </div>
+            
+            <!-- Ingredient Card 2 -->
+            <div class="ingredient-card">
+                <img src="images/ingredient-2.png" alt="Bahan 2" onerror="this.style.display='none'">
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CONTACT PAGE ==================== -->
+    <div id="contact" class="page">
+        
+        <!-- Contact Hero Section -->
+        <section class="contact-hero">
+            <h1>CONTACT US</h1>
+            <p>Hubungi Kami<br>Kami Siap Menerima Pesanan Anda</p>
+        </section>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <p>Temukan Kami diberbagai Platform Berikut Untuk Informasi, Pemesanan dan Update Terbaru Dari Yurmayur Bintan</p>
+
+            <!-- Contact Methods -->
+            <div class="contact-methods">
+                
+                <!-- Phone Contact -->
+                <div class="contact-method">
+                    <a href="tel:+6281270019380" class="contact-link">
+                        <div class="contact-icon">📞</div>
+                        <h3>Phone Number</h3>
+                        <p>+62 812-7001-938</p>
+                    </a>
+                </div>
+                
+                <!-- WhatsApp Contact -->
+                <div class="contact-method">
+                    <a href="https://wa.me/6281270019380" target="_blank" class="contact-link">
+                        <div class="contact-icon">💬</div>
+                        <h3>Whatsapp</h3>
+                        <p>+62 812-7001-938</p>
+                    </a>
+                </div>
+                
+                <!-- Facebook Contact -->
+                <div class="contact-method">
+                    <a href="https://facebook.com/fauzani" target="_blank" class="contact-link">
+                        <div class="contact-icon">👤</div>
+                        <h3>Facebook</h3>
+                        <p>Fauzani</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Store Location Section -->
+        <section class="store-section">
+            <h2>Yurmayur Bintan Stores</h2>
+            <div class="store-content">
+                
+                <!-- Store Address -->
+                <div class="store-info">
+                    <h3>Alamat</h3>
+                    <p>Jl. Beringin Indah Barat,<br>
+                    Gang Pelita, Kelurahan Batu IX,<br>
+                    Kecamatan Tanjungpinang Timur,<br>
+                    Kota Tanjungpinang, Provinsi Kepulauan Riau, Indonesia - 29125.</p>
+                </div>
+                
+                <!-- Store Image -->
+                <div class="store-image">
+                    <div class="store-img">
+                        <!-- Replace with actual store image -->
+                        <img src="images/store-front.png" alt="Toko Yurmayur" onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="footer-content">
+            
+            <!-- Navigation Links -->
+            <div class="footer-section">
+                <h3>Navigasi</h3>
+                <ul>
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Links -->
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="https://wa.me/6281270019380" target="_blank">Whatsapp</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Alamat</a></li>
+                </ul>
+            </div>
+            
+            <!-- Social Media Links -->
+            <div class="footer-section">
+                <h3>Social Media</h3>
+                <ul>
+                    <li><a href="https://facebook.com/fauzani" target="_blank">Facebook</a></li>
+                    <li><a href="https://instagram.com/yurmayurbintan" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>Taste the Authentic — Sambal Lingkung by Yurmayur<br>© 2025 Yurmayur Bintan. All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
